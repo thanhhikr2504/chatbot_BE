@@ -1,0 +1,38 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+
+## VS / Rider
+.vs/
+.idea/
+*.swp
+
+## Build outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+publish/
+
+## Logs
+logs/
+*.log
+
+## Secrets
+appsettings.*.local.json
+secrets.json
+.env
+.env.*
+
+## Tests
+TestResults/
+coverage.*
+*.trx
+
+## OS
+.DS_Store
+Thumbs.db
