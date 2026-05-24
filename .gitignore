@@ -23,6 +23,8 @@ logs/
 *.log
 
 ## Secrets
+appsettings.*.json
+!appsettings.json
 appsettings.*.local.json
 secrets.json
 .env
